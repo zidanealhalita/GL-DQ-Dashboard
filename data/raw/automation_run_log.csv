@@ -1,0 +1,357 @@
+run_id,flow_name,platform,run_timestamp,status,duration_sec,rows_processed,error_message,retry_count
+RUN00001,PA-GL-Extract-Daily,Power Automate,2026-08-31 06:02:00,Succeeded,32,514,,0
+RUN00002,PA-FX-Rate-Update,Power Automate,2026-08-31 06:07:00,Succeeded,20,5,,0
+RUN00003,PA-CostCenter-Master-Sync,Power Automate,2026-08-31 06:18:00,Succeeded,34,14,,0
+RUN00004,PBI-Dataset-Refresh,Power BI Service,2026-08-31 06:08:00,Succeeded,25,53967,,0
+RUN00005,PA-GL-Extract-Daily,Power Automate,2026-09-01 06:06:00,Succeeded,23,437,,0
+RUN00006,PA-FX-Rate-Update,Power Automate,2026-09-01 06:19:00,Failed,31,0,HTTP 503 from rate provider,0
+RUN00007,PA-CostCenter-Master-Sync,Power Automate,2026-09-01 06:05:00,Succeeded,71,14,,0
+RUN00008,PBI-Dataset-Refresh,Power BI Service,2026-09-01 06:19:00,Failed,28,0,Gateway offline,0
+RUN00009,PA-GL-Extract-Daily,Power Automate,2026-09-02 06:06:00,Succeeded,36,605,,0
+RUN00010,PA-FX-Rate-Update,Power Automate,2026-09-02 06:04:00,Succeeded,40,4,,0
+RUN00011,PA-CostCenter-Master-Sync,Power Automate,2026-09-02 06:09:00,Succeeded,123,12,,0
+RUN00012,PBI-Dataset-Refresh,Power BI Service,2026-09-02 06:07:00,Succeeded,40,48797,,0
+RUN00013,PA-GL-Extract-Daily,Power Automate,2026-09-03 06:14:00,Succeeded with warnings,32,196,Row count below threshold (possible partial extract),0
+RUN00014,PA-FX-Rate-Update,Power Automate,2026-09-03 06:06:00,Succeeded,53,3,,0
+RUN00015,PA-CostCenter-Master-Sync,Power Automate,2026-09-03 06:13:00,Succeeded,53,11,,0
+RUN00016,PBI-Dataset-Refresh,Power BI Service,2026-09-03 06:06:00,Succeeded,64,53622,,0
+RUN00017,PA-GL-Extract-Daily,Power Automate,2026-09-04 06:10:00,Succeeded,12,651,,0
+RUN00018,PA-FX-Rate-Update,Power Automate,2026-09-04 06:11:00,Succeeded,41,3,,0
+RUN00019,PA-CostCenter-Master-Sync,Power Automate,2026-09-04 06:11:00,Succeeded,22,17,,0
+RUN00020,PBI-Dataset-Refresh,Power BI Service,2026-09-04 06:07:00,Succeeded,39,48875,,0
+RUN00021,PA-GL-Extract-Daily,Power Automate,2026-09-05 06:01:00,Skipped,0,0,Weekend - no schedule,0
+RUN00022,PA-FX-Rate-Update,Power Automate,2026-09-05 06:18:00,Skipped,0,0,Weekend - no schedule,0
+RUN00023,PA-CostCenter-Master-Sync,Power Automate,2026-09-05 06:08:00,Succeeded,24,11,,0
+RUN00024,PBI-Dataset-Refresh,Power BI Service,2026-09-05 06:14:00,Succeeded,15,56863,,0
+RUN00025,PA-GL-Extract-Daily,Power Automate,2026-09-06 06:07:00,Skipped,0,0,Weekend - no schedule,0
+RUN00026,PA-FX-Rate-Update,Power Automate,2026-09-06 06:16:00,Skipped,0,0,Weekend - no schedule,0
+RUN00027,PA-CostCenter-Master-Sync,Power Automate,2026-09-06 06:14:00,Succeeded,32,13,,0
+RUN00028,PBI-Dataset-Refresh,Power BI Service,2026-09-06 06:02:00,Succeeded,35,54996,,0
+RUN00029,PA-GL-Extract-Daily,Power Automate,2026-09-07 06:15:00,Succeeded,38,564,,0
+RUN00030,PA-FX-Rate-Update,Power Automate,2026-09-07 06:15:00,Succeeded,25,3,,0
+RUN00031,PA-CostCenter-Master-Sync,Power Automate,2026-09-07 06:17:00,Succeeded,23,15,,0
+RUN00032,PBI-Dataset-Refresh,Power BI Service,2026-09-07 06:07:00,Succeeded,32,47584,,0
+RUN00033,PA-GL-Extract-Daily,Power Automate,2026-09-08 06:03:00,Failed,82,0,Schema change: column 'cost_center' missing,0
+RUN00034,PA-FX-Rate-Update,Power Automate,2026-09-08 06:14:00,Succeeded,69,4,,0
+RUN00035,PA-CostCenter-Master-Sync,Power Automate,2026-09-08 06:09:00,Succeeded,50,15,,0
+RUN00036,PBI-Dataset-Refresh,Power BI Service,2026-09-08 06:04:00,Failed,54,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00037,PA-GL-Extract-Daily,Power Automate,2026-09-09 06:09:00,Succeeded,44,661,,0
+RUN00038,PA-FX-Rate-Update,Power Automate,2026-09-09 06:03:00,Succeeded,40,2,,0
+RUN00039,PA-CostCenter-Master-Sync,Power Automate,2026-09-09 06:07:00,Succeeded,21,13,,0
+RUN00040,PBI-Dataset-Refresh,Power BI Service,2026-09-09 06:14:00,Succeeded,34,53997,,0
+RUN00041,PA-GL-Extract-Daily,Power Automate,2026-09-10 06:02:00,Succeeded with warnings,26,200,Row count below threshold (possible partial extract),0
+RUN00042,PA-FX-Rate-Update,Power Automate,2026-09-10 06:03:00,Succeeded,30,4,,0
+RUN00043,PA-CostCenter-Master-Sync,Power Automate,2026-09-10 06:10:00,Succeeded,45,15,,0
+RUN00044,PBI-Dataset-Refresh,Power BI Service,2026-09-10 06:15:00,Succeeded,79,50900,,0
+RUN00045,PA-GL-Extract-Daily,Power Automate,2026-09-11 06:17:00,Failed,30,0,Authentication token expired,1
+RUN00046,PA-FX-Rate-Update,Power Automate,2026-09-11 06:01:00,Succeeded,78,3,,0
+RUN00047,PA-CostCenter-Master-Sync,Power Automate,2026-09-11 06:14:00,Succeeded,34,15,,0
+RUN00048,PBI-Dataset-Refresh,Power BI Service,2026-09-11 06:02:00,Failed,13,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00049,PA-GL-Extract-Daily,Power Automate,2026-09-12 06:03:00,Skipped,0,0,Weekend - no schedule,0
+RUN00050,PA-FX-Rate-Update,Power Automate,2026-09-12 06:02:00,Skipped,0,0,Weekend - no schedule,0
+RUN00051,PA-CostCenter-Master-Sync,Power Automate,2026-09-12 06:03:00,Succeeded,13,12,,0
+RUN00052,PBI-Dataset-Refresh,Power BI Service,2026-09-12 06:12:00,Succeeded,47,51006,,0
+RUN00053,PA-GL-Extract-Daily,Power Automate,2026-09-13 06:16:00,Skipped,0,0,Weekend - no schedule,0
+RUN00054,PA-FX-Rate-Update,Power Automate,2026-09-13 06:16:00,Skipped,0,0,Weekend - no schedule,0
+RUN00055,PA-CostCenter-Master-Sync,Power Automate,2026-09-13 06:07:00,Succeeded,40,13,,0
+RUN00056,PBI-Dataset-Refresh,Power BI Service,2026-09-13 06:14:00,Succeeded,34,44938,,0
+RUN00057,PA-GL-Extract-Daily,Power Automate,2026-09-14 06:05:00,Succeeded,45,624,,0
+RUN00058,PA-FX-Rate-Update,Power Automate,2026-09-14 06:01:00,Succeeded,76,3,,0
+RUN00059,PA-CostCenter-Master-Sync,Power Automate,2026-09-14 06:14:00,Succeeded,26,12,,0
+RUN00060,PBI-Dataset-Refresh,Power BI Service,2026-09-14 06:13:00,Succeeded,47,40822,,0
+RUN00061,PA-GL-Extract-Daily,Power Automate,2026-09-15 06:18:00,Succeeded,16,587,,0
+RUN00062,PA-FX-Rate-Update,Power Automate,2026-09-15 06:12:00,Succeeded,20,3,,0
+RUN00063,PA-CostCenter-Master-Sync,Power Automate,2026-09-15 06:15:00,Succeeded,17,15,,0
+RUN00064,PBI-Dataset-Refresh,Power BI Service,2026-09-15 06:07:00,Succeeded,50,43688,,0
+RUN00065,PA-GL-Extract-Daily,Power Automate,2026-09-16 06:19:00,Succeeded,57,602,,0
+RUN00066,PA-FX-Rate-Update,Power Automate,2026-09-16 06:07:00,Succeeded,31,4,,0
+RUN00067,PA-CostCenter-Master-Sync,Power Automate,2026-09-16 06:17:00,Succeeded,45,13,,0
+RUN00068,PBI-Dataset-Refresh,Power BI Service,2026-09-16 06:14:00,Succeeded,8,50765,,0
+RUN00069,PA-GL-Extract-Daily,Power Automate,2026-09-17 06:03:00,Succeeded,23,560,,0
+RUN00070,PA-FX-Rate-Update,Power Automate,2026-09-17 06:09:00,Succeeded,29,3,,0
+RUN00071,PA-CostCenter-Master-Sync,Power Automate,2026-09-17 06:00:00,Succeeded,17,13,,0
+RUN00072,PBI-Dataset-Refresh,Power BI Service,2026-09-17 06:02:00,Succeeded,40,43988,,0
+RUN00073,PA-GL-Extract-Daily,Power Automate,2026-09-18 06:11:00,Succeeded,38,655,,0
+RUN00074,PA-FX-Rate-Update,Power Automate,2026-09-18 06:14:00,Succeeded,30,3,,0
+RUN00075,PA-CostCenter-Master-Sync,Power Automate,2026-09-18 06:02:00,Failed,18,0,Gateway offline,0
+RUN00076,PBI-Dataset-Refresh,Power BI Service,2026-09-18 06:03:00,Succeeded,19,56390,,0
+RUN00077,PA-GL-Extract-Daily,Power Automate,2026-09-19 06:14:00,Skipped,0,0,Weekend - no schedule,0
+RUN00078,PA-FX-Rate-Update,Power Automate,2026-09-19 06:00:00,Skipped,0,0,Weekend - no schedule,0
+RUN00079,PA-CostCenter-Master-Sync,Power Automate,2026-09-19 06:06:00,Succeeded,19,16,,0
+RUN00080,PBI-Dataset-Refresh,Power BI Service,2026-09-19 06:11:00,Succeeded,40,62382,,0
+RUN00081,PA-GL-Extract-Daily,Power Automate,2026-09-20 06:02:00,Skipped,0,0,Weekend - no schedule,0
+RUN00082,PA-FX-Rate-Update,Power Automate,2026-09-20 06:19:00,Skipped,0,0,Weekend - no schedule,0
+RUN00083,PA-CostCenter-Master-Sync,Power Automate,2026-09-20 06:11:00,Succeeded,57,11,,0
+RUN00084,PBI-Dataset-Refresh,Power BI Service,2026-09-20 06:14:00,Succeeded,47,35450,,0
+RUN00085,PA-GL-Extract-Daily,Power Automate,2026-09-21 06:13:00,Succeeded,20,798,,0
+RUN00086,PA-FX-Rate-Update,Power Automate,2026-09-21 06:00:00,Succeeded,15,4,,0
+RUN00087,PA-CostCenter-Master-Sync,Power Automate,2026-09-21 06:17:00,Succeeded,37,16,,0
+RUN00088,PBI-Dataset-Refresh,Power BI Service,2026-09-21 06:14:00,Succeeded,18,40761,,0
+RUN00089,PA-GL-Extract-Daily,Power Automate,2026-09-22 06:05:00,Succeeded,67,593,,0
+RUN00090,PA-FX-Rate-Update,Power Automate,2026-09-22 06:01:00,Succeeded,129,4,,0
+RUN00091,PA-CostCenter-Master-Sync,Power Automate,2026-09-22 06:01:00,Succeeded,34,12,,0
+RUN00092,PBI-Dataset-Refresh,Power BI Service,2026-09-22 06:18:00,Succeeded,9,57742,,0
+RUN00093,PA-GL-Extract-Daily,Power Automate,2026-09-23 06:11:00,Succeeded,18,668,,0
+RUN00094,PA-FX-Rate-Update,Power Automate,2026-09-23 06:02:00,Succeeded,82,4,,0
+RUN00095,PA-CostCenter-Master-Sync,Power Automate,2026-09-23 06:12:00,Succeeded,20,11,,0
+RUN00096,PBI-Dataset-Refresh,Power BI Service,2026-09-23 06:04:00,Succeeded,25,42440,,0
+RUN00097,PA-GL-Extract-Daily,Power Automate,2026-09-24 06:08:00,Failed,35,0,Timeout connecting to SQL source,1
+RUN00098,PA-FX-Rate-Update,Power Automate,2026-09-24 06:17:00,Succeeded,81,4,,0
+RUN00099,PA-CostCenter-Master-Sync,Power Automate,2026-09-24 06:18:00,Succeeded,38,15,,0
+RUN00100,PBI-Dataset-Refresh,Power BI Service,2026-09-24 06:19:00,Failed,34,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00101,PA-GL-Extract-Daily,Power Automate,2026-09-25 06:13:00,Succeeded,19,648,,0
+RUN00102,PA-FX-Rate-Update,Power Automate,2026-09-25 06:03:00,Succeeded,30,3,,0
+RUN00103,PA-CostCenter-Master-Sync,Power Automate,2026-09-25 06:13:00,Succeeded,66,13,,0
+RUN00104,PBI-Dataset-Refresh,Power BI Service,2026-09-25 06:02:00,Succeeded,32,46827,,0
+RUN00105,PA-GL-Extract-Daily,Power Automate,2026-09-26 06:19:00,Skipped,0,0,Weekend - no schedule,0
+RUN00106,PA-FX-Rate-Update,Power Automate,2026-09-26 06:18:00,Skipped,0,0,Weekend - no schedule,0
+RUN00107,PA-CostCenter-Master-Sync,Power Automate,2026-09-26 06:09:00,Succeeded,28,15,,0
+RUN00108,PBI-Dataset-Refresh,Power BI Service,2026-09-26 06:03:00,Succeeded,35,49348,,0
+RUN00109,PA-GL-Extract-Daily,Power Automate,2026-09-27 06:10:00,Skipped,0,0,Weekend - no schedule,0
+RUN00110,PA-FX-Rate-Update,Power Automate,2026-09-27 06:02:00,Skipped,0,0,Weekend - no schedule,0
+RUN00111,PA-CostCenter-Master-Sync,Power Automate,2026-09-27 06:10:00,Succeeded with warnings,21,4,Row count below threshold (possible partial extract),0
+RUN00112,PBI-Dataset-Refresh,Power BI Service,2026-09-27 06:10:00,Succeeded,27,56984,,0
+RUN00113,PA-GL-Extract-Daily,Power Automate,2026-09-28 06:03:00,Succeeded,26,662,,0
+RUN00114,PA-FX-Rate-Update,Power Automate,2026-09-28 06:11:00,Succeeded,32,4,,0
+RUN00115,PA-CostCenter-Master-Sync,Power Automate,2026-09-28 06:01:00,Succeeded,70,12,,0
+RUN00116,PBI-Dataset-Refresh,Power BI Service,2026-09-28 06:17:00,Succeeded,102,52114,,0
+RUN00117,PA-GL-Extract-Daily,Power Automate,2026-09-29 06:02:00,Succeeded,137,623,,0
+RUN00118,PA-FX-Rate-Update,Power Automate,2026-09-29 06:08:00,Succeeded,24,3,,0
+RUN00119,PA-CostCenter-Master-Sync,Power Automate,2026-09-29 06:12:00,Succeeded,26,16,,0
+RUN00120,PBI-Dataset-Refresh,Power BI Service,2026-09-29 06:18:00,Succeeded,18,45185,,0
+RUN00121,PA-GL-Extract-Daily,Power Automate,2026-09-30 06:03:00,Succeeded with warnings,46,238,Row count below threshold (possible partial extract),0
+RUN00122,PA-FX-Rate-Update,Power Automate,2026-09-30 06:02:00,Succeeded with warnings,36,1,Row count below threshold (possible partial extract),0
+RUN00123,PA-CostCenter-Master-Sync,Power Automate,2026-09-30 06:06:00,Succeeded,48,15,,0
+RUN00124,PBI-Dataset-Refresh,Power BI Service,2026-09-30 06:08:00,Succeeded,84,53408,,0
+RUN00125,PA-GL-Extract-Daily,Power Automate,2026-10-01 06:09:00,Succeeded,28,642,,0
+RUN00126,PA-FX-Rate-Update,Power Automate,2026-10-01 06:15:00,Failed,25,0,Authentication token expired,2
+RUN00127,PA-CostCenter-Master-Sync,Power Automate,2026-10-01 06:14:00,Succeeded,26,11,,0
+RUN00128,PBI-Dataset-Refresh,Power BI Service,2026-10-01 06:17:00,Succeeded,57,41615,,0
+RUN00129,PA-GL-Extract-Daily,Power Automate,2026-10-02 06:04:00,Succeeded,23,470,,0
+RUN00130,PA-FX-Rate-Update,Power Automate,2026-10-02 06:10:00,Failed,77,0,HTTP 503 from rate provider,1
+RUN00131,PA-CostCenter-Master-Sync,Power Automate,2026-10-02 06:08:00,Succeeded,22,13,,0
+RUN00132,PBI-Dataset-Refresh,Power BI Service,2026-10-02 06:03:00,Succeeded,49,59545,,0
+RUN00133,PA-GL-Extract-Daily,Power Automate,2026-10-03 06:04:00,Skipped,0,0,Weekend - no schedule,0
+RUN00134,PA-FX-Rate-Update,Power Automate,2026-10-03 06:16:00,Skipped,0,0,Weekend - no schedule,0
+RUN00135,PA-CostCenter-Master-Sync,Power Automate,2026-10-03 06:08:00,Succeeded,28,13,,0
+RUN00136,PBI-Dataset-Refresh,Power BI Service,2026-10-03 06:15:00,Succeeded,37,63019,,0
+RUN00137,PA-GL-Extract-Daily,Power Automate,2026-10-04 06:06:00,Skipped,0,0,Weekend - no schedule,0
+RUN00138,PA-FX-Rate-Update,Power Automate,2026-10-04 06:15:00,Skipped,0,0,Weekend - no schedule,0
+RUN00139,PA-CostCenter-Master-Sync,Power Automate,2026-10-04 06:00:00,Failed,33,0,Gateway offline,2
+RUN00140,PBI-Dataset-Refresh,Power BI Service,2026-10-04 06:03:00,Succeeded,37,50077,,0
+RUN00141,PA-GL-Extract-Daily,Power Automate,2026-10-05 06:11:00,Succeeded,98,642,,0
+RUN00142,PA-FX-Rate-Update,Power Automate,2026-10-05 06:15:00,Succeeded,54,4,,0
+RUN00143,PA-CostCenter-Master-Sync,Power Automate,2026-10-05 06:03:00,Succeeded,14,12,,0
+RUN00144,PBI-Dataset-Refresh,Power BI Service,2026-10-05 06:02:00,Succeeded,51,50234,,0
+RUN00145,PA-GL-Extract-Daily,Power Automate,2026-10-06 06:17:00,Failed,17,0,Authentication token expired,0
+RUN00146,PA-FX-Rate-Update,Power Automate,2026-10-06 06:13:00,Failed,35,0,HTTP 503 from rate provider,1
+RUN00147,PA-CostCenter-Master-Sync,Power Automate,2026-10-06 06:15:00,Failed,68,0,Duplicate key in master list,1
+RUN00148,PBI-Dataset-Refresh,Power BI Service,2026-10-06 06:18:00,Failed,37,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00149,PA-GL-Extract-Daily,Power Automate,2026-10-07 06:19:00,Failed,13,0,Timeout connecting to SQL source,2
+RUN00150,PA-FX-Rate-Update,Power Automate,2026-10-07 06:19:00,Succeeded,74,3,,0
+RUN00151,PA-CostCenter-Master-Sync,Power Automate,2026-10-07 06:07:00,Succeeded,39,15,,0
+RUN00152,PBI-Dataset-Refresh,Power BI Service,2026-10-07 06:08:00,Failed,98,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00153,PA-GL-Extract-Daily,Power Automate,2026-10-08 06:04:00,Succeeded,36,595,,0
+RUN00154,PA-FX-Rate-Update,Power Automate,2026-10-08 06:08:00,Succeeded,22,4,,0
+RUN00155,PA-CostCenter-Master-Sync,Power Automate,2026-10-08 06:14:00,Succeeded,35,12,,0
+RUN00156,PBI-Dataset-Refresh,Power BI Service,2026-10-08 06:15:00,Succeeded,28,50669,,0
+RUN00157,PA-GL-Extract-Daily,Power Automate,2026-10-09 06:18:00,Succeeded,25,622,,0
+RUN00158,PA-FX-Rate-Update,Power Automate,2026-10-09 06:12:00,Succeeded,16,4,,0
+RUN00159,PA-CostCenter-Master-Sync,Power Automate,2026-10-09 06:13:00,Succeeded,53,15,,0
+RUN00160,PBI-Dataset-Refresh,Power BI Service,2026-10-09 06:02:00,Failed,77,0,Credentials invalid for data source,1
+RUN00161,PA-GL-Extract-Daily,Power Automate,2026-10-10 06:11:00,Skipped,0,0,Weekend - no schedule,0
+RUN00162,PA-FX-Rate-Update,Power Automate,2026-10-10 06:05:00,Skipped,0,0,Weekend - no schedule,0
+RUN00163,PA-CostCenter-Master-Sync,Power Automate,2026-10-10 06:11:00,Succeeded,74,13,,0
+RUN00164,PBI-Dataset-Refresh,Power BI Service,2026-10-10 06:01:00,Succeeded,54,46856,,0
+RUN00165,PA-GL-Extract-Daily,Power Automate,2026-10-11 06:04:00,Skipped,0,0,Weekend - no schedule,0
+RUN00166,PA-FX-Rate-Update,Power Automate,2026-10-11 06:04:00,Skipped,0,0,Weekend - no schedule,0
+RUN00167,PA-CostCenter-Master-Sync,Power Automate,2026-10-11 06:13:00,Succeeded,52,14,,0
+RUN00168,PBI-Dataset-Refresh,Power BI Service,2026-10-11 06:05:00,Succeeded,15,52676,,0
+RUN00169,PA-GL-Extract-Daily,Power Automate,2026-10-12 06:01:00,Succeeded,57,462,,0
+RUN00170,PA-FX-Rate-Update,Power Automate,2026-10-12 06:02:00,Succeeded,42,3,,0
+RUN00171,PA-CostCenter-Master-Sync,Power Automate,2026-10-12 06:19:00,Succeeded,16,15,,0
+RUN00172,PBI-Dataset-Refresh,Power BI Service,2026-10-12 06:17:00,Succeeded,47,50853,,0
+RUN00173,PA-GL-Extract-Daily,Power Automate,2026-10-13 06:06:00,Succeeded,56,613,,0
+RUN00174,PA-FX-Rate-Update,Power Automate,2026-10-13 06:12:00,Succeeded,51,5,,0
+RUN00175,PA-CostCenter-Master-Sync,Power Automate,2026-10-13 06:15:00,Succeeded,44,14,,0
+RUN00176,PBI-Dataset-Refresh,Power BI Service,2026-10-13 06:10:00,Succeeded,23,56501,,0
+RUN00177,PA-GL-Extract-Daily,Power Automate,2026-10-14 06:06:00,Succeeded,37,504,,0
+RUN00178,PA-FX-Rate-Update,Power Automate,2026-10-14 06:12:00,Succeeded,188,4,,0
+RUN00179,PA-CostCenter-Master-Sync,Power Automate,2026-10-14 06:07:00,Succeeded,38,12,,0
+RUN00180,PBI-Dataset-Refresh,Power BI Service,2026-10-14 06:18:00,Succeeded,59,61081,,0
+RUN00181,PA-GL-Extract-Daily,Power Automate,2026-10-15 06:01:00,Succeeded,16,575,,0
+RUN00182,PA-FX-Rate-Update,Power Automate,2026-10-15 06:06:00,Succeeded,28,4,,0
+RUN00183,PA-CostCenter-Master-Sync,Power Automate,2026-10-15 06:16:00,Succeeded,36,14,,0
+RUN00184,PBI-Dataset-Refresh,Power BI Service,2026-10-15 06:04:00,Succeeded,18,43762,,0
+RUN00185,PA-GL-Extract-Daily,Power Automate,2026-10-16 06:13:00,Succeeded,61,603,,0
+RUN00186,PA-FX-Rate-Update,Power Automate,2026-10-16 06:05:00,Succeeded,43,3,,0
+RUN00187,PA-CostCenter-Master-Sync,Power Automate,2026-10-16 06:15:00,Succeeded,48,12,,0
+RUN00188,PBI-Dataset-Refresh,Power BI Service,2026-10-16 06:01:00,Succeeded,50,59154,,0
+RUN00189,PA-GL-Extract-Daily,Power Automate,2026-10-17 06:12:00,Skipped,0,0,Weekend - no schedule,0
+RUN00190,PA-FX-Rate-Update,Power Automate,2026-10-17 06:13:00,Skipped,0,0,Weekend - no schedule,0
+RUN00191,PA-CostCenter-Master-Sync,Power Automate,2026-10-17 06:07:00,Succeeded,58,18,,0
+RUN00192,PBI-Dataset-Refresh,Power BI Service,2026-10-17 06:07:00,Succeeded,43,51978,,0
+RUN00193,PA-GL-Extract-Daily,Power Automate,2026-10-18 06:13:00,Skipped,0,0,Weekend - no schedule,0
+RUN00194,PA-FX-Rate-Update,Power Automate,2026-10-18 06:01:00,Skipped,0,0,Weekend - no schedule,0
+RUN00195,PA-CostCenter-Master-Sync,Power Automate,2026-10-18 06:10:00,Succeeded,37,15,,0
+RUN00196,PBI-Dataset-Refresh,Power BI Service,2026-10-18 06:06:00,Succeeded,45,48082,,0
+RUN00197,PA-GL-Extract-Daily,Power Automate,2026-10-19 06:10:00,Succeeded,50,530,,0
+RUN00198,PA-FX-Rate-Update,Power Automate,2026-10-19 06:03:00,Succeeded,29,3,,0
+RUN00199,PA-CostCenter-Master-Sync,Power Automate,2026-10-19 06:11:00,Succeeded,89,12,,0
+RUN00200,PBI-Dataset-Refresh,Power BI Service,2026-10-19 06:16:00,Succeeded,31,51887,,0
+RUN00201,PA-GL-Extract-Daily,Power Automate,2026-10-20 06:03:00,Succeeded,92,638,,0
+RUN00202,PA-FX-Rate-Update,Power Automate,2026-10-20 06:15:00,Succeeded,38,3,,0
+RUN00203,PA-CostCenter-Master-Sync,Power Automate,2026-10-20 06:19:00,Succeeded,31,15,,0
+RUN00204,PBI-Dataset-Refresh,Power BI Service,2026-10-20 06:00:00,Succeeded,52,51474,,0
+RUN00205,PA-GL-Extract-Daily,Power Automate,2026-10-21 06:05:00,Succeeded,22,552,,0
+RUN00206,PA-FX-Rate-Update,Power Automate,2026-10-21 06:09:00,Succeeded,40,4,,0
+RUN00207,PA-CostCenter-Master-Sync,Power Automate,2026-10-21 06:11:00,Succeeded,40,14,,0
+RUN00208,PBI-Dataset-Refresh,Power BI Service,2026-10-21 06:00:00,Succeeded,75,57256,,0
+RUN00209,PA-GL-Extract-Daily,Power Automate,2026-10-22 06:03:00,Succeeded,21,615,,0
+RUN00210,PA-FX-Rate-Update,Power Automate,2026-10-22 06:19:00,Succeeded,28,4,,0
+RUN00211,PA-CostCenter-Master-Sync,Power Automate,2026-10-22 06:15:00,Succeeded,43,10,,0
+RUN00212,PBI-Dataset-Refresh,Power BI Service,2026-10-22 06:13:00,Succeeded,31,56547,,0
+RUN00213,PA-GL-Extract-Daily,Power Automate,2026-10-23 06:19:00,Succeeded,30,536,,0
+RUN00214,PA-FX-Rate-Update,Power Automate,2026-10-23 06:13:00,Failed,70,0,HTTP 503 from rate provider,0
+RUN00215,PA-CostCenter-Master-Sync,Power Automate,2026-10-23 06:18:00,Succeeded with warnings,41,5,Row count below threshold (possible partial extract),0
+RUN00216,PBI-Dataset-Refresh,Power BI Service,2026-10-23 06:12:00,Succeeded,43,50355,,0
+RUN00217,PA-GL-Extract-Daily,Power Automate,2026-10-24 06:11:00,Skipped,0,0,Weekend - no schedule,0
+RUN00218,PA-FX-Rate-Update,Power Automate,2026-10-24 06:11:00,Skipped,0,0,Weekend - no schedule,0
+RUN00219,PA-CostCenter-Master-Sync,Power Automate,2026-10-24 06:14:00,Succeeded,54,12,,0
+RUN00220,PBI-Dataset-Refresh,Power BI Service,2026-10-24 06:00:00,Failed,31,0,Gateway offline,0
+RUN00221,PA-GL-Extract-Daily,Power Automate,2026-10-25 06:07:00,Skipped,0,0,Weekend - no schedule,0
+RUN00222,PA-FX-Rate-Update,Power Automate,2026-10-25 06:14:00,Skipped,0,0,Weekend - no schedule,0
+RUN00223,PA-CostCenter-Master-Sync,Power Automate,2026-10-25 06:07:00,Succeeded,37,14,,0
+RUN00224,PBI-Dataset-Refresh,Power BI Service,2026-10-25 06:12:00,Succeeded,61,61037,,0
+RUN00225,PA-GL-Extract-Daily,Power Automate,2026-10-26 06:03:00,Succeeded,56,623,,0
+RUN00226,PA-FX-Rate-Update,Power Automate,2026-10-26 06:02:00,Succeeded,17,4,,0
+RUN00227,PA-CostCenter-Master-Sync,Power Automate,2026-10-26 06:15:00,Succeeded,45,16,,0
+RUN00228,PBI-Dataset-Refresh,Power BI Service,2026-10-26 06:03:00,Succeeded,33,55116,,0
+RUN00229,PA-GL-Extract-Daily,Power Automate,2026-10-27 06:04:00,Succeeded,24,569,,0
+RUN00230,PA-FX-Rate-Update,Power Automate,2026-10-27 06:10:00,Succeeded,24,4,,0
+RUN00231,PA-CostCenter-Master-Sync,Power Automate,2026-10-27 06:05:00,Succeeded,18,12,,0
+RUN00232,PBI-Dataset-Refresh,Power BI Service,2026-10-27 06:09:00,Succeeded,55,54172,,0
+RUN00233,PA-GL-Extract-Daily,Power Automate,2026-10-28 06:12:00,Succeeded,8,545,,0
+RUN00234,PA-FX-Rate-Update,Power Automate,2026-10-28 06:07:00,Failed,34,0,HTTP 503 from rate provider,2
+RUN00235,PA-CostCenter-Master-Sync,Power Automate,2026-10-28 06:10:00,Succeeded,44,13,,0
+RUN00236,PBI-Dataset-Refresh,Power BI Service,2026-10-28 06:03:00,Succeeded,55,50625,,0
+RUN00237,PA-GL-Extract-Daily,Power Automate,2026-10-29 06:04:00,Succeeded,23,550,,0
+RUN00238,PA-FX-Rate-Update,Power Automate,2026-10-29 06:05:00,Succeeded,40,4,,0
+RUN00239,PA-CostCenter-Master-Sync,Power Automate,2026-10-29 06:08:00,Succeeded,11,13,,0
+RUN00240,PBI-Dataset-Refresh,Power BI Service,2026-10-29 06:17:00,Succeeded,22,53959,,0
+RUN00241,PA-GL-Extract-Daily,Power Automate,2026-10-30 06:16:00,Succeeded,43,651,,0
+RUN00242,PA-FX-Rate-Update,Power Automate,2026-10-30 06:05:00,Succeeded,43,4,,0
+RUN00243,PA-CostCenter-Master-Sync,Power Automate,2026-10-30 06:03:00,Succeeded,30,16,,0
+RUN00244,PBI-Dataset-Refresh,Power BI Service,2026-10-30 06:12:00,Succeeded,29,41565,,0
+RUN00245,PA-GL-Extract-Daily,Power Automate,2026-10-31 06:19:00,Skipped,0,0,Weekend - no schedule,0
+RUN00246,PA-FX-Rate-Update,Power Automate,2026-10-31 06:09:00,Skipped,0,0,Weekend - no schedule,0
+RUN00247,PA-CostCenter-Master-Sync,Power Automate,2026-10-31 06:01:00,Succeeded,13,16,,0
+RUN00248,PBI-Dataset-Refresh,Power BI Service,2026-10-31 06:10:00,Succeeded,35,60552,,0
+RUN00249,PA-GL-Extract-Daily,Power Automate,2026-11-01 06:02:00,Skipped,0,0,Weekend - no schedule,0
+RUN00250,PA-FX-Rate-Update,Power Automate,2026-11-01 06:17:00,Skipped,0,0,Weekend - no schedule,0
+RUN00251,PA-CostCenter-Master-Sync,Power Automate,2026-11-01 06:00:00,Succeeded,93,15,,0
+RUN00252,PBI-Dataset-Refresh,Power BI Service,2026-11-01 06:17:00,Succeeded,40,57385,,0
+RUN00253,PA-GL-Extract-Daily,Power Automate,2026-11-02 06:06:00,Succeeded,24,440,,0
+RUN00254,PA-FX-Rate-Update,Power Automate,2026-11-02 06:18:00,Succeeded,55,3,,0
+RUN00255,PA-CostCenter-Master-Sync,Power Automate,2026-11-02 06:09:00,Failed,34,0,Duplicate key in master list,0
+RUN00256,PBI-Dataset-Refresh,Power BI Service,2026-11-02 06:06:00,Succeeded,50,49887,,0
+RUN00257,PA-GL-Extract-Daily,Power Automate,2026-11-03 06:19:00,Succeeded,28,683,,0
+RUN00258,PA-FX-Rate-Update,Power Automate,2026-11-03 06:17:00,Succeeded,13,3,,0
+RUN00259,PA-CostCenter-Master-Sync,Power Automate,2026-11-03 06:01:00,Succeeded,44,14,,0
+RUN00260,PBI-Dataset-Refresh,Power BI Service,2026-11-03 06:13:00,Failed,54,0,Credentials invalid for data source,1
+RUN00261,PA-GL-Extract-Daily,Power Automate,2026-11-04 06:16:00,Failed,19,0,Authentication token expired,0
+RUN00262,PA-FX-Rate-Update,Power Automate,2026-11-04 06:04:00,Succeeded,15,4,,0
+RUN00263,PA-CostCenter-Master-Sync,Power Automate,2026-11-04 06:03:00,Succeeded,13,15,,0
+RUN00264,PBI-Dataset-Refresh,Power BI Service,2026-11-04 06:17:00,Failed,49,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00265,PA-GL-Extract-Daily,Power Automate,2026-11-05 06:00:00,Succeeded,14,522,,0
+RUN00266,PA-FX-Rate-Update,Power Automate,2026-11-05 06:06:00,Succeeded,29,3,,0
+RUN00267,PA-CostCenter-Master-Sync,Power Automate,2026-11-05 06:08:00,Succeeded,61,15,,0
+RUN00268,PBI-Dataset-Refresh,Power BI Service,2026-11-05 06:06:00,Succeeded,48,55995,,0
+RUN00269,PA-GL-Extract-Daily,Power Automate,2026-11-06 06:15:00,Succeeded,29,683,,0
+RUN00270,PA-FX-Rate-Update,Power Automate,2026-11-06 06:08:00,Succeeded,38,3,,0
+RUN00271,PA-CostCenter-Master-Sync,Power Automate,2026-11-06 06:05:00,Succeeded,28,12,,0
+RUN00272,PBI-Dataset-Refresh,Power BI Service,2026-11-06 06:10:00,Succeeded,24,54611,,0
+RUN00273,PA-GL-Extract-Daily,Power Automate,2026-11-07 06:08:00,Skipped,0,0,Weekend - no schedule,0
+RUN00274,PA-FX-Rate-Update,Power Automate,2026-11-07 06:08:00,Skipped,0,0,Weekend - no schedule,0
+RUN00275,PA-CostCenter-Master-Sync,Power Automate,2026-11-07 06:14:00,Succeeded,65,15,,0
+RUN00276,PBI-Dataset-Refresh,Power BI Service,2026-11-07 06:13:00,Succeeded with warnings,43,22536,Row count below threshold (possible partial extract),0
+RUN00277,PA-GL-Extract-Daily,Power Automate,2026-11-08 06:02:00,Skipped,0,0,Weekend - no schedule,0
+RUN00278,PA-FX-Rate-Update,Power Automate,2026-11-08 06:18:00,Skipped,0,0,Weekend - no schedule,0
+RUN00279,PA-CostCenter-Master-Sync,Power Automate,2026-11-08 06:10:00,Succeeded,48,11,,0
+RUN00280,PBI-Dataset-Refresh,Power BI Service,2026-11-08 06:05:00,Succeeded,39,42823,,0
+RUN00281,PA-GL-Extract-Daily,Power Automate,2026-11-09 06:02:00,Succeeded,21,532,,0
+RUN00282,PA-FX-Rate-Update,Power Automate,2026-11-09 06:16:00,Succeeded,27,4,,0
+RUN00283,PA-CostCenter-Master-Sync,Power Automate,2026-11-09 06:12:00,Succeeded,69,15,,0
+RUN00284,PBI-Dataset-Refresh,Power BI Service,2026-11-09 06:13:00,Succeeded,57,49389,,0
+RUN00285,PA-GL-Extract-Daily,Power Automate,2026-11-10 06:00:00,Succeeded,44,620,,0
+RUN00286,PA-FX-Rate-Update,Power Automate,2026-11-10 06:19:00,Failed,23,0,Authentication token expired,0
+RUN00287,PA-CostCenter-Master-Sync,Power Automate,2026-11-10 06:02:00,Succeeded,42,12,,0
+RUN00288,PBI-Dataset-Refresh,Power BI Service,2026-11-10 06:01:00,Succeeded,46,49850,,0
+RUN00289,PA-GL-Extract-Daily,Power Automate,2026-11-11 06:13:00,Succeeded,13,767,,0
+RUN00290,PA-FX-Rate-Update,Power Automate,2026-11-11 06:03:00,Failed,43,0,Authentication token expired,2
+RUN00291,PA-CostCenter-Master-Sync,Power Automate,2026-11-11 06:04:00,Succeeded,28,10,,0
+RUN00292,PBI-Dataset-Refresh,Power BI Service,2026-11-11 06:15:00,Succeeded,70,51728,,0
+RUN00293,PA-GL-Extract-Daily,Power Automate,2026-11-12 06:02:00,Succeeded,16,603,,0
+RUN00294,PA-FX-Rate-Update,Power Automate,2026-11-12 06:16:00,Succeeded,43,4,,0
+RUN00295,PA-CostCenter-Master-Sync,Power Automate,2026-11-12 06:09:00,Succeeded,36,15,,0
+RUN00296,PBI-Dataset-Refresh,Power BI Service,2026-11-12 06:03:00,Succeeded,27,53322,,0
+RUN00297,PA-GL-Extract-Daily,Power Automate,2026-11-13 06:08:00,Succeeded,40,494,,0
+RUN00298,PA-FX-Rate-Update,Power Automate,2026-11-13 06:19:00,Succeeded,21,3,,0
+RUN00299,PA-CostCenter-Master-Sync,Power Automate,2026-11-13 06:03:00,Succeeded,107,16,,0
+RUN00300,PBI-Dataset-Refresh,Power BI Service,2026-11-13 06:13:00,Failed,16,0,Credentials invalid for data source,0
+RUN00301,PA-GL-Extract-Daily,Power Automate,2026-11-14 06:19:00,Skipped,0,0,Weekend - no schedule,0
+RUN00302,PA-FX-Rate-Update,Power Automate,2026-11-14 06:09:00,Skipped,0,0,Weekend - no schedule,0
+RUN00303,PA-CostCenter-Master-Sync,Power Automate,2026-11-14 06:01:00,Succeeded,43,16,,0
+RUN00304,PBI-Dataset-Refresh,Power BI Service,2026-11-14 06:17:00,Succeeded,32,52892,,0
+RUN00305,PA-GL-Extract-Daily,Power Automate,2026-11-15 06:08:00,Skipped,0,0,Weekend - no schedule,0
+RUN00306,PA-FX-Rate-Update,Power Automate,2026-11-15 06:19:00,Skipped,0,0,Weekend - no schedule,0
+RUN00307,PA-CostCenter-Master-Sync,Power Automate,2026-11-15 06:17:00,Succeeded,55,12,,0
+RUN00308,PBI-Dataset-Refresh,Power BI Service,2026-11-15 06:12:00,Succeeded,44,53173,,0
+RUN00309,PA-GL-Extract-Daily,Power Automate,2026-11-16 06:08:00,Succeeded,57,527,,0
+RUN00310,PA-FX-Rate-Update,Power Automate,2026-11-16 06:15:00,Succeeded,54,3,,0
+RUN00311,PA-CostCenter-Master-Sync,Power Automate,2026-11-16 06:04:00,Succeeded,39,13,,0
+RUN00312,PBI-Dataset-Refresh,Power BI Service,2026-11-16 06:09:00,Succeeded,54,51512,,0
+RUN00313,PA-GL-Extract-Daily,Power Automate,2026-11-17 06:02:00,Failed,13,0,Timeout connecting to SQL source,2
+RUN00314,PA-FX-Rate-Update,Power Automate,2026-11-17 06:07:00,Succeeded,26,3,,0
+RUN00315,PA-CostCenter-Master-Sync,Power Automate,2026-11-17 06:19:00,Succeeded,64,13,,0
+RUN00316,PBI-Dataset-Refresh,Power BI Service,2026-11-17 06:08:00,Failed,68,0,Upstream flow failed: PA-GL-Extract-Daily,0
+RUN00317,PA-GL-Extract-Daily,Power Automate,2026-11-18 06:17:00,Succeeded,19,588,,0
+RUN00318,PA-FX-Rate-Update,Power Automate,2026-11-18 06:09:00,Succeeded,67,3,,0
+RUN00319,PA-CostCenter-Master-Sync,Power Automate,2026-11-18 06:04:00,Failed,17,0,Duplicate key in master list,2
+RUN00320,PBI-Dataset-Refresh,Power BI Service,2026-11-18 06:12:00,Succeeded,40,52835,,0
+RUN00321,PA-GL-Extract-Daily,Power Automate,2026-11-19 06:01:00,Succeeded,49,704,,0
+RUN00322,PA-FX-Rate-Update,Power Automate,2026-11-19 06:02:00,Succeeded,38,4,,0
+RUN00323,PA-CostCenter-Master-Sync,Power Automate,2026-11-19 06:07:00,Succeeded,31,17,,0
+RUN00324,PBI-Dataset-Refresh,Power BI Service,2026-11-19 06:03:00,Succeeded,46,46665,,0
+RUN00325,PA-GL-Extract-Daily,Power Automate,2026-11-20 06:14:00,Succeeded,91,517,,0
+RUN00326,PA-FX-Rate-Update,Power Automate,2026-11-20 06:19:00,Succeeded,38,4,,0
+RUN00327,PA-CostCenter-Master-Sync,Power Automate,2026-11-20 06:04:00,Succeeded,41,14,,0
+RUN00328,PBI-Dataset-Refresh,Power BI Service,2026-11-20 06:15:00,Succeeded,25,48488,,0
+RUN00329,PA-GL-Extract-Daily,Power Automate,2026-11-21 06:12:00,Skipped,0,0,Weekend - no schedule,0
+RUN00330,PA-FX-Rate-Update,Power Automate,2026-11-21 06:05:00,Skipped,0,0,Weekend - no schedule,0
+RUN00331,PA-CostCenter-Master-Sync,Power Automate,2026-11-21 06:05:00,Succeeded,22,13,,0
+RUN00332,PBI-Dataset-Refresh,Power BI Service,2026-11-21 06:11:00,Succeeded,67,56399,,0
+RUN00333,PA-GL-Extract-Daily,Power Automate,2026-11-22 06:11:00,Skipped,0,0,Weekend - no schedule,0
+RUN00334,PA-FX-Rate-Update,Power Automate,2026-11-22 06:06:00,Skipped,0,0,Weekend - no schedule,0
+RUN00335,PA-CostCenter-Master-Sync,Power Automate,2026-11-22 06:10:00,Succeeded,28,15,,0
+RUN00336,PBI-Dataset-Refresh,Power BI Service,2026-11-22 06:02:00,Succeeded,82,53496,,0
+RUN00337,PA-GL-Extract-Daily,Power Automate,2026-11-23 06:13:00,Succeeded,36,712,,0
+RUN00338,PA-FX-Rate-Update,Power Automate,2026-11-23 06:00:00,Succeeded,28,3,,0
+RUN00339,PA-CostCenter-Master-Sync,Power Automate,2026-11-23 06:06:00,Succeeded,37,12,,0
+RUN00340,PBI-Dataset-Refresh,Power BI Service,2026-11-23 06:03:00,Succeeded,45,49787,,0
+RUN00341,PA-GL-Extract-Daily,Power Automate,2026-11-24 06:17:00,Succeeded,55,520,,0
+RUN00342,PA-FX-Rate-Update,Power Automate,2026-11-24 06:05:00,Succeeded,15,3,,0
+RUN00343,PA-CostCenter-Master-Sync,Power Automate,2026-11-24 06:05:00,Succeeded,61,12,,0
+RUN00344,PBI-Dataset-Refresh,Power BI Service,2026-11-24 06:19:00,Succeeded,20,48117,,0
+RUN00345,PA-GL-Extract-Daily,Power Automate,2026-11-25 06:18:00,Succeeded,21,692,,0
+RUN00346,PA-FX-Rate-Update,Power Automate,2026-11-25 06:15:00,Succeeded,29,4,,0
+RUN00347,PA-CostCenter-Master-Sync,Power Automate,2026-11-25 06:00:00,Succeeded,53,12,,0
+RUN00348,PBI-Dataset-Refresh,Power BI Service,2026-11-25 06:17:00,Succeeded,33,45891,,0
+RUN00349,PA-GL-Extract-Daily,Power Automate,2026-11-26 06:02:00,Succeeded,66,668,,0
+RUN00350,PA-FX-Rate-Update,Power Automate,2026-11-26 06:14:00,Succeeded,15,3,,0
+RUN00351,PA-CostCenter-Master-Sync,Power Automate,2026-11-26 06:01:00,Succeeded,46,14,,0
+RUN00352,PBI-Dataset-Refresh,Power BI Service,2026-11-26 06:11:00,Succeeded,66,58438,,0
+RUN00353,PA-GL-Extract-Daily,Power Automate,2026-11-27 06:15:00,Succeeded with warnings,31,225,Row count below threshold (possible partial extract),0
+RUN00354,PA-FX-Rate-Update,Power Automate,2026-11-27 06:14:00,Succeeded,50,3,,0
+RUN00355,PA-CostCenter-Master-Sync,Power Automate,2026-11-27 06:05:00,Succeeded,18,14,,0
+RUN00356,PBI-Dataset-Refresh,Power BI Service,2026-11-27 06:10:00,Succeeded,103,49372,,0

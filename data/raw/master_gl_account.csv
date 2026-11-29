@@ -1,0 +1,12 @@
+gl_account,account_name,account_group,status
+6000,Salaries & Wages,People Cost,Active
+6050,Bonus & Benefits,People Cost,Active
+6100,Marketing & Promotion,Commercial Spend,Active
+6150,Medical Education & Congresses,Commercial Spend,Active
+6200,Travel & Entertainment,Other Opex,Active
+6250,Consultancy & Professional Fees,Operating Cost,Active
+6300,IT & Software,Operating Cost,Active
+6350,Rent & Facilities,Operating Cost,Active
+6400,Depreciation,Operating Cost,Active
+6500,Clinical Trials & R&D,R&D Spend,Active
+6900,Other Operating Expenses,Other Opex,Active

@@ -1,0 +1,14 @@
+cost_center_id,cost_center_name,function,department,owner_role,status
+CC1001,Sales - Diabetes & Obesity,Commercial,Sales,Sales Director DO,Active
+CC1002,Sales - Rare Disease,Commercial,Sales,Sales Director RD,Active
+CC1003,Marketing - Diabetes & Obesity,Commercial,Marketing,Marketing Director DO,Active
+CC1004,Marketing - Rare Disease & CV,Commercial,Marketing,Marketing Director RD,Active
+CC1005,Medical Affairs,Medical,Medical Affairs,Medical Director,Active
+CC1006,Clinical Development,R&D,Clinical,Head of Clinical,Active
+CC1007,Quality & Regulatory,R&D,Regulatory,Head of Regulatory,Active
+CC2001,Supply Chain & Logistics,Operations,Supply Chain,Head of Supply Chain,Active
+CC3001,Finance & FP&A,G&A,Finance,Finance Director,Active
+CC3002,HR & People,G&A,HR,HR Director,Active
+CC3003,IT & Digital,G&A,IT,Head of IT,Active
+CC3004,Legal & Compliance,G&A,Legal,Legal Counsel,Active
+CC1008,Legacy Promo (decommissioned),Commercial,Marketing,n/a,Blocked

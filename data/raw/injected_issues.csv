@@ -1,0 +1,696 @@
+doc_number,issue_type,expected_action,original_value,injected_value
+4900000087,amount_outlier_x100,flag_for_review,15373000.0,1537300000.0
+4900000892,amount_outlier_x100,flag_for_review,19434000.0,1943400000.0
+4900001012,amount_outlier_x100,flag_for_review,1909000.0,190900000.0
+4900001186,amount_outlier_x100,flag_for_review,41448000.0,4144800000.0
+4900001451,amount_outlier_x100,flag_for_review,4424000.0,442400000.0
+4900002027,amount_outlier_x100,flag_for_review,333617000.0,33361700000.0
+4900002722,amount_outlier_x100,flag_for_review,10686000.0,1068600000.0
+4900002902,amount_outlier_x100,flag_for_review,143244000.0,14324400000.0
+4900002932,amount_outlier_x100,flag_for_review,114822000.0,11482200000.0
+4900004241,amount_outlier_x100,flag_for_review,369758000.0,36975800000.0
+4900004444,amount_outlier_x100,flag_for_review,3812000.0,381200000.0
+4900004445,amount_outlier_x100,flag_for_review,24750000.0,2475000000.0
+4900000139,blocked_cost_center,raise_to_data_owner,CC1006,CC1008
+4900000490,blocked_cost_center,raise_to_data_owner,CC2001,CC1008
+4900001468,blocked_cost_center,raise_to_data_owner,CC2001,CC1008
+4900002297,blocked_cost_center,raise_to_data_owner,CC1007,CC1008
+4900003368,blocked_cost_center,raise_to_data_owner,CC1007,CC1008
+4900003402,blocked_cost_center,raise_to_data_owner,CC3003,CC1008
+4900003569,blocked_cost_center,raise_to_data_owner,CC1004,CC1008
+4900003809,blocked_cost_center,raise_to_data_owner,CC2001,CC1008
+4900003817,blocked_cost_center,raise_to_data_owner,CC3002,CC1008
+4900003989,blocked_cost_center,raise_to_data_owner,CC1006,CC1008
+4900004155,blocked_cost_center,raise_to_data_owner,CC1005,CC1008
+4900004219,blocked_cost_center,raise_to_data_owner,CC1006,CC1008
+4900000042,cc_format_variant,auto_fix,CC1003,'cc1003'
+4900000231,cc_format_variant,auto_fix,CC3001,'3001'
+4900000235,cc_format_variant,auto_fix,CC1001,'CC1001 '
+4900000256,cc_format_variant,auto_fix,CC1007,'1007'
+4900000290,cc_format_variant,auto_fix,CC1006,'CC1006 '
+4900000455,cc_format_variant,auto_fix,CC1007,'1007'
+4900000503,cc_format_variant,auto_fix,CC1003,'CC-1003'
+4900000571,cc_format_variant,auto_fix,CC3001,'cc3001'
+4900000595,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900000628,cc_format_variant,auto_fix,CC1001,'1001'
+4900000653,cc_format_variant,auto_fix,CC1007,'CC-1007'
+4900000684,cc_format_variant,auto_fix,CC2001,'CC2001 '
+4900000756,cc_format_variant,auto_fix,CC1002,'cc1002'
+4900000780,cc_format_variant,auto_fix,CC1003,'CC1003 '
+4900000884,cc_format_variant,auto_fix,CC1001,'cc1001'
+4900000894,cc_format_variant,auto_fix,CC1004,'CC1004 '
+4900000900,cc_format_variant,auto_fix,CC1005,'1005'
+4900000970,cc_format_variant,auto_fix,CC1001,'CC-1001'
+4900000996,cc_format_variant,auto_fix,CC1006,'1006'
+4900001056,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900001074,cc_format_variant,auto_fix,CC3001,'CC3001 '
+4900001099,cc_format_variant,auto_fix,CC1005,'1005'
+4900001114,cc_format_variant,auto_fix,CC2001,'cc2001'
+4900001182,cc_format_variant,auto_fix,CC1003,'cc1003'
+4900001193,cc_format_variant,auto_fix,CC1007,'CC1007 '
+4900001219,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900001225,cc_format_variant,auto_fix,CC1005,'CC-1005'
+4900001231,cc_format_variant,auto_fix,CC1007,'cc1007'
+4900001265,cc_format_variant,auto_fix,CC1004,'1004'
+4900001485,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900001494,cc_format_variant,auto_fix,CC2001,'CC-2001'
+4900001672,cc_format_variant,auto_fix,CC1002,'CC1002 '
+4900001673,cc_format_variant,auto_fix,CC1002,'CC-1002'
+4900001697,cc_format_variant,auto_fix,CC1006,'CC-1006'
+4900001713,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900001757,cc_format_variant,auto_fix,CC1003,'CC1003 '
+4900001764,cc_format_variant,auto_fix,CC1005,'1005'
+4900001773,cc_format_variant,auto_fix,CC1007,'cc1007'
+4900001801,cc_format_variant,auto_fix,CC1003,'1003'
+4900001871,cc_format_variant,auto_fix,CC3003,'3003'
+4900001910,cc_format_variant,auto_fix,CC1007,'CC-1007'
+4900001929,cc_format_variant,auto_fix,CC3003,'3003'
+4900002041,cc_format_variant,auto_fix,CC1005,'CC-1005'
+4900002064,cc_format_variant,auto_fix,CC1006,'CC-1006'
+4900002110,cc_format_variant,auto_fix,CC1005,'cc1005'
+4900002137,cc_format_variant,auto_fix,CC3001,'CC-3001'
+4900002199,cc_format_variant,auto_fix,CC1006,'CC-1006'
+4900002202,cc_format_variant,auto_fix,CC3001,'CC-3001'
+4900002204,cc_format_variant,auto_fix,CC3002,'3002'
+4900002205,cc_format_variant,auto_fix,CC3004,'CC3004 '
+4900002223,cc_format_variant,auto_fix,CC1004,'1004'
+4900002334,cc_format_variant,auto_fix,CC1003,'1003'
+4900002337,cc_format_variant,auto_fix,CC1003,'cc1003'
+4900002457,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900002560,cc_format_variant,auto_fix,CC2001,'cc2001'
+4900002562,cc_format_variant,auto_fix,CC2001,'CC-2001'
+4900002580,cc_format_variant,auto_fix,CC1002,'1002'
+4900002581,cc_format_variant,auto_fix,CC1002,'CC1002 '
+4900002684,cc_format_variant,auto_fix,CC3004,'CC-3004'
+4900002692,cc_format_variant,auto_fix,CC1005,'cc1005'
+4900002706,cc_format_variant,auto_fix,CC1005,'cc1005'
+4900002720,cc_format_variant,auto_fix,CC1003,'CC-1003'
+4900002771,cc_format_variant,auto_fix,CC1007,'1007'
+4900002772,cc_format_variant,auto_fix,CC1007,'CC1007 '
+4900002826,cc_format_variant,auto_fix,CC1005,'CC-1005'
+4900002837,cc_format_variant,auto_fix,CC1007,'CC1007 '
+4900002861,cc_format_variant,auto_fix,CC1002,'CC1002 '
+4900002880,cc_format_variant,auto_fix,CC1003,'1003'
+4900002940,cc_format_variant,auto_fix,CC3003,'cc3003'
+4900003021,cc_format_variant,auto_fix,CC1001,'CC-1001'
+4900003065,cc_format_variant,auto_fix,CC2001,'CC2001 '
+4900003072,cc_format_variant,auto_fix,CC1001,'1001'
+4900003175,cc_format_variant,auto_fix,CC1006,'CC-1006'
+4900003198,cc_format_variant,auto_fix,CC1004,'CC1004 '
+4900003255,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900003273,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900003302,cc_format_variant,auto_fix,CC1003,'cc1003'
+4900003305,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900003315,cc_format_variant,auto_fix,CC1007,'1007'
+4900003330,cc_format_variant,auto_fix,CC3004,'3004'
+4900003331,cc_format_variant,auto_fix,CC3004,'cc3004'
+4900003332,cc_format_variant,auto_fix,CC3004,'CC3004 '
+4900003360,cc_format_variant,auto_fix,CC1006,'cc1006'
+4900003383,cc_format_variant,auto_fix,CC3004,'cc3004'
+4900003439,cc_format_variant,auto_fix,CC3001,'CC3001 '
+4900003521,cc_format_variant,auto_fix,CC1004,'CC-1004'
+4900003558,cc_format_variant,auto_fix,CC1006,'CC1006 '
+4900003597,cc_format_variant,auto_fix,CC3004,'cc3004'
+4900003683,cc_format_variant,auto_fix,CC1006,'CC1006 '
+4900003714,cc_format_variant,auto_fix,CC1005,'1005'
+4900003767,cc_format_variant,auto_fix,CC2001,'CC2001 '
+4900003819,cc_format_variant,auto_fix,CC3003,'CC3003 '
+4900003829,cc_format_variant,auto_fix,CC1003,'CC-1003'
+4900003846,cc_format_variant,auto_fix,CC1003,'1003'
+4900003883,cc_format_variant,auto_fix,CC2001,'CC-2001'
+4900003959,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900003963,cc_format_variant,auto_fix,CC1006,'1006'
+4900003995,cc_format_variant,auto_fix,CC1002,'1002'
+4900004006,cc_format_variant,auto_fix,CC1001,'1001'
+4900004076,cc_format_variant,auto_fix,CC1007,'CC-1007'
+4900004078,cc_format_variant,auto_fix,CC1007,'CC-1007'
+4900004099,cc_format_variant,auto_fix,CC3001,'CC-3001'
+4900004114,cc_format_variant,auto_fix,CC3002,'cc3002'
+4900004182,cc_format_variant,auto_fix,CC3002,'cc3002'
+4900004184,cc_format_variant,auto_fix,CC3003,'cc3003'
+4900004231,cc_format_variant,auto_fix,CC1003,'CC1003 '
+4900004233,cc_format_variant,auto_fix,CC1005,'CC1005 '
+4900004235,cc_format_variant,auto_fix,CC1006,'CC1006 '
+4900004253,cc_format_variant,auto_fix,CC1003,'CC1003 '
+4900004284,cc_format_variant,auto_fix,CC3003,'3003'
+4900004381,cc_format_variant,auto_fix,CC3003,'CC3003 '
+4900004431,cc_format_variant,auto_fix,CC1001,'CC-1001'
+4900004460,cc_format_variant,auto_fix,CC1006,'1006'
+4900004531,cc_format_variant,auto_fix,CC1007,'CC-1007'
+4900004599,cc_format_variant,auto_fix,CC1005,'cc1005'
+4900004615,cc_format_variant,auto_fix,CC1001,'CC1001 '
+4900004670,cc_format_variant,auto_fix,CC1002,'CC1002 '
+4900004676,cc_format_variant,auto_fix,CC1006,'cc1006'
+4900004702,cc_format_variant,auto_fix,CC1003,'cc1003'
+4900004758,cc_format_variant,auto_fix,CC1007,'1007'
+4900000025,cross_period_posting,flag_for_review,2026-01-02,2026-02-05
+4900000086,cross_period_posting,flag_for_review,2026-01-06,2026-02-05
+4900000089,cross_period_posting,flag_for_review,2026-01-06,2026-02-07
+4900000314,cross_period_posting,flag_for_review,2026-01-20,2026-02-08
+4900000456,cross_period_posting,flag_for_review,2026-01-26,2026-02-10
+4900000507,cross_period_posting,flag_for_review,2026-01-28,2026-02-05
+4900000576,cross_period_posting,flag_for_review,2026-02-04,2026-03-08
+4900000585,cross_period_posting,flag_for_review,2026-02-04,2026-03-02
+4900000635,cross_period_posting,flag_for_review,2026-02-09,2026-03-06
+4900000651,cross_period_posting,flag_for_review,2026-02-09,2026-03-07
+4900000702,cross_period_posting,flag_for_review,2026-02-13,2026-03-06
+4900000749,cross_period_posting,flag_for_review,2026-02-16,2026-03-09
+4900000819,cross_period_posting,flag_for_review,2026-02-23,2026-03-07
+4900000869,cross_period_posting,flag_for_review,2026-02-24,2026-03-06
+4900000943,cross_period_posting,flag_for_review,2026-02-26,2026-03-06
+4900000946,cross_period_posting,flag_for_review,2026-02-26,2026-03-08
+4900000960,cross_period_posting,flag_for_review,2026-02-27,2026-03-07
+4900000992,cross_period_posting,flag_for_review,2026-03-02,2026-04-01
+4900001016,cross_period_posting,flag_for_review,2026-03-03,2026-04-08
+4900001117,cross_period_posting,flag_for_review,2026-03-09,2026-04-09
+4900001133,cross_period_posting,flag_for_review,2026-03-10,2026-04-08
+4900001281,cross_period_posting,flag_for_review,2026-03-18,2026-04-01
+4900001366,cross_period_posting,flag_for_review,2026-03-24,2026-04-08
+4900001622,cross_period_posting,flag_for_review,2026-04-10,2026-05-01
+4900001659,cross_period_posting,flag_for_review,2026-04-13,2026-05-02
+4900001678,cross_period_posting,flag_for_review,2026-04-14,2026-05-06
+4900001680,cross_period_posting,flag_for_review,2026-04-14,2026-05-03
+4900001707,cross_period_posting,flag_for_review,2026-04-16,2026-05-07
+4900001712,cross_period_posting,flag_for_review,2026-04-16,2026-05-07
+4900001727,cross_period_posting,flag_for_review,2026-04-16,2026-05-05
+4900001931,cross_period_posting,flag_for_review,2026-04-27,2026-05-08
+4900001974,cross_period_posting,flag_for_review,2026-05-04,2026-06-09
+4900002035,cross_period_posting,flag_for_review,2026-05-05,2026-06-09
+4900002085,cross_period_posting,flag_for_review,2026-05-08,2026-06-08
+4900002148,cross_period_posting,flag_for_review,2026-05-12,2026-06-04
+4900002154,cross_period_posting,flag_for_review,2026-05-13,2026-06-06
+4900002428,cross_period_posting,flag_for_review,2026-05-27,2026-06-05
+4900002633,cross_period_posting,flag_for_review,2026-06-12,2026-07-01
+4900002752,cross_period_posting,flag_for_review,2026-06-22,2026-07-03
+4900002879,cross_period_posting,flag_for_review,2026-06-29,2026-07-04
+4900002900,cross_period_posting,flag_for_review,2026-07-01,2026-08-10
+4900002931,cross_period_posting,flag_for_review,2026-07-03,2026-08-07
+4900003043,cross_period_posting,flag_for_review,2026-07-08,2026-08-06
+4900003061,cross_period_posting,flag_for_review,2026-07-10,2026-08-06
+4900003167,cross_period_posting,flag_for_review,2026-07-17,2026-08-03
+4900003185,cross_period_posting,flag_for_review,2026-07-20,2026-08-02
+4900003345,cross_period_posting,flag_for_review,2026-07-27,2026-08-08
+4900003413,cross_period_posting,flag_for_review,2026-08-03,2026-09-02
+4900003534,cross_period_posting,flag_for_review,2026-08-10,2026-09-03
+4900003554,cross_period_posting,flag_for_review,2026-08-11,2026-09-06
+4900003578,cross_period_posting,flag_for_review,2026-08-12,2026-09-06
+4900003611,cross_period_posting,flag_for_review,2026-08-17,2026-09-10
+4900003627,cross_period_posting,flag_for_review,2026-08-17,2026-09-01
+4900003780,cross_period_posting,flag_for_review,2026-08-24,2026-09-01
+4900003881,cross_period_posting,flag_for_review,2026-09-01,2026-10-01
+4900003893,cross_period_posting,flag_for_review,2026-09-01,2026-10-08
+4900003897,cross_period_posting,flag_for_review,2026-09-02,2026-10-02
+4900003944,cross_period_posting,flag_for_review,2026-09-07,2026-10-05
+4900004010,cross_period_posting,flag_for_review,2026-09-10,2026-10-04
+4900004073,cross_period_posting,flag_for_review,2026-09-14,2026-10-10
+4900004168,cross_period_posting,flag_for_review,2026-09-21,2026-10-08
+4900004223,cross_period_posting,flag_for_review,2026-09-23,2026-10-08
+4900004238,cross_period_posting,flag_for_review,2026-09-24,2026-10-07
+4900004244,cross_period_posting,flag_for_review,2026-09-25,2026-10-09
+4900004281,cross_period_posting,flag_for_review,2026-09-25,2026-10-08
+4900004617,cross_period_posting,flag_for_review,2026-10-19,2026-11-02
+4900004632,cross_period_posting,flag_for_review,2026-10-19,2026-11-09
+4900004635,cross_period_posting,flag_for_review,2026-10-19,2026-11-07
+4900004734,cross_period_posting,flag_for_review,2026-10-26,2026-11-07
+4900004755,cross_period_posting,flag_for_review,2026-10-26,2026-11-08
+4900000092,currency_variant,auto_fix,IDR,'idr'
+4900000093,currency_variant,auto_fix,IDR,'IDR '
+4900000149,currency_variant,auto_fix,IDR,'idr'
+4900000180,currency_variant,auto_fix,IDR,'IDR '
+4900000214,currency_variant,auto_fix,IDR,'IDR '
+4900000264,currency_variant,auto_fix,IDR,'Rp'
+4900000336,currency_variant,auto_fix,IDR,'idr'
+4900000380,currency_variant,auto_fix,IDR,'Rp'
+4900000474,currency_variant,auto_fix,IDR,'Rp'
+4900000647,currency_variant,auto_fix,IDR,'idr'
+4900000920,currency_variant,auto_fix,IDR,'IDR '
+4900000972,currency_variant,auto_fix,IDR,'IDR '
+4900001125,currency_variant,auto_fix,IDR,'idr'
+4900001501,currency_variant,auto_fix,IDR,'idr'
+4900001588,currency_variant,auto_fix,IDR,'Rp'
+4900001717,currency_variant,auto_fix,IDR,'Rp'
+4900002010,currency_variant,auto_fix,IDR,'idr'
+4900002052,currency_variant,auto_fix,IDR,'IDR '
+4900002304,currency_variant,auto_fix,IDR,'Rp'
+4900002318,currency_variant,auto_fix,IDR,'Rp'
+4900002449,currency_variant,auto_fix,IDR,'Rp'
+4900002537,currency_variant,auto_fix,IDR,'Rp'
+4900002721,currency_variant,auto_fix,IDR,'idr'
+4900002739,currency_variant,auto_fix,IDR,'idr'
+4900002920,currency_variant,auto_fix,IDR,'Rp'
+4900003127,currency_variant,auto_fix,IDR,'Rp'
+4900003162,currency_variant,auto_fix,IDR,'idr'
+4900003204,currency_variant,auto_fix,IDR,'Rp'
+4900003357,currency_variant,auto_fix,IDR,'IDR '
+4900003438,currency_variant,auto_fix,IDR,'idr'
+4900003445,currency_variant,auto_fix,IDR,'idr'
+4900003670,currency_variant,auto_fix,IDR,'idr'
+4900003695,currency_variant,auto_fix,IDR,'Rp'
+4900003905,currency_variant,auto_fix,IDR,'Rp'
+4900003910,currency_variant,auto_fix,IDR,'IDR '
+4900004143,currency_variant,auto_fix,IDR,'Rp'
+4900004217,currency_variant,auto_fix,IDR,'idr'
+4900004363,currency_variant,auto_fix,IDR,'IDR '
+4900004508,currency_variant,auto_fix,IDR,'IDR '
+4900004809,currency_variant,auto_fix,IDR,'Rp'
+4900000101,duplicate_row,exclude_duplicate,,second occurrence
+4900000130,duplicate_row,exclude_duplicate,,second occurrence
+4900000137,duplicate_row,exclude_duplicate,,second occurrence
+4900000173,duplicate_row,exclude_duplicate,,second occurrence
+4900000268,duplicate_row,exclude_duplicate,,second occurrence
+4900000287,duplicate_row,exclude_duplicate,,second occurrence
+4900000327,duplicate_row,exclude_duplicate,,second occurrence
+4900000373,duplicate_row,exclude_duplicate,,second occurrence
+4900000632,duplicate_row,exclude_duplicate,,second occurrence
+4900000724,duplicate_row,exclude_duplicate,,second occurrence
+4900000858,duplicate_row,exclude_duplicate,,second occurrence
+4900000912,duplicate_row,exclude_duplicate,,second occurrence
+4900001014,duplicate_row,exclude_duplicate,,second occurrence
+4900001213,duplicate_row,exclude_duplicate,,second occurrence
+4900001344,duplicate_row,exclude_duplicate,,second occurrence
+4900001360,duplicate_row,exclude_duplicate,,second occurrence
+4900001385,duplicate_row,exclude_duplicate,,second occurrence
+4900001441,duplicate_row,exclude_duplicate,,second occurrence
+4900001480,duplicate_row,exclude_duplicate,,second occurrence
+4900001488,duplicate_row,exclude_duplicate,,second occurrence
+4900001547,duplicate_row,exclude_duplicate,,second occurrence
+4900001641,duplicate_row,exclude_duplicate,,second occurrence
+4900001652,duplicate_row,exclude_duplicate,,second occurrence
+4900001663,duplicate_row,exclude_duplicate,,second occurrence
+4900001664,duplicate_row,exclude_duplicate,,second occurrence
+4900001750,duplicate_row,exclude_duplicate,,second occurrence
+4900001772,duplicate_row,exclude_duplicate,,second occurrence
+4900001790,duplicate_row,exclude_duplicate,,second occurrence
+4900001977,duplicate_row,exclude_duplicate,,second occurrence
+4900002156,duplicate_row,exclude_duplicate,,second occurrence
+4900002265,duplicate_row,exclude_duplicate,,second occurrence
+4900002292,duplicate_row,exclude_duplicate,,second occurrence
+4900002338,duplicate_row,exclude_duplicate,,second occurrence
+4900002384,duplicate_row,exclude_duplicate,,second occurrence
+4900002520,duplicate_row,exclude_duplicate,,second occurrence
+4900002568,duplicate_row,exclude_duplicate,,second occurrence
+4900002790,duplicate_row,exclude_duplicate,,second occurrence
+4900002803,duplicate_row,exclude_duplicate,,second occurrence
+4900002941,duplicate_row,exclude_duplicate,,second occurrence
+4900003074,duplicate_row,exclude_duplicate,,second occurrence
+4900003096,duplicate_row,exclude_duplicate,,second occurrence
+4900003200,duplicate_row,exclude_duplicate,,second occurrence
+4900003326,duplicate_row,exclude_duplicate,,second occurrence
+4900003373,duplicate_row,exclude_duplicate,,second occurrence
+4900003636,duplicate_row,exclude_duplicate,,second occurrence
+4900003685,duplicate_row,exclude_duplicate,,second occurrence
+4900003777,duplicate_row,exclude_duplicate,,second occurrence
+4900003785,duplicate_row,exclude_duplicate,,second occurrence
+4900003980,duplicate_row,exclude_duplicate,,second occurrence
+4900003985,duplicate_row,exclude_duplicate,,second occurrence
+4900004001,duplicate_row,exclude_duplicate,,second occurrence
+4900004082,duplicate_row,exclude_duplicate,,second occurrence
+4900004196,duplicate_row,exclude_duplicate,,second occurrence
+4900004209,duplicate_row,exclude_duplicate,,second occurrence
+4900004287,duplicate_row,exclude_duplicate,,second occurrence
+4900004485,duplicate_row,exclude_duplicate,,second occurrence
+4900004689,duplicate_row,exclude_duplicate,,second occurrence
+4900004732,duplicate_row,exclude_duplicate,,second occurrence
+4900004733,duplicate_row,exclude_duplicate,,second occurrence
+4900004807,duplicate_row,exclude_duplicate,,second occurrence
+4900000041,gl_format_variant,auto_fix,6150,'6150.0'
+4900000098,gl_format_variant,auto_fix,6900,'6900.0'
+4900000165,gl_format_variant,auto_fix,6100,'6100.0'
+4900000391,gl_format_variant,auto_fix,6050,' 6050'
+4900000466,gl_format_variant,auto_fix,6900,'6900.0'
+4900000531,gl_format_variant,auto_fix,6200,' 6200'
+4900000602,gl_format_variant,auto_fix,6300,' 6300'
+4900000776,gl_format_variant,auto_fix,6900,'6900.0'
+4900000882,gl_format_variant,auto_fix,6050,'6050.0'
+4900000951,gl_format_variant,auto_fix,6250,' 6250'
+4900001091,gl_format_variant,auto_fix,6250,' 6250'
+4900001259,gl_format_variant,auto_fix,6900,' 6900'
+4900001291,gl_format_variant,auto_fix,6200,' 6200'
+4900001309,gl_format_variant,auto_fix,6100,'6100.0'
+4900001369,gl_format_variant,auto_fix,6300,'6300.0'
+4900001397,gl_format_variant,auto_fix,6050,' 6050'
+4900001436,gl_format_variant,auto_fix,6300,'6300.0'
+4900001669,gl_format_variant,auto_fix,6150,'6150.0'
+4900001690,gl_format_variant,auto_fix,6150,'6150.0'
+4900001818,gl_format_variant,auto_fix,6250,'6250.0'
+4900001820,gl_format_variant,auto_fix,6250,'6250.0'
+4900001916,gl_format_variant,auto_fix,6900,' 6900'
+4900001976,gl_format_variant,auto_fix,6200,'6200.0'
+4900001990,gl_format_variant,auto_fix,6250,'6250.0'
+4900002070,gl_format_variant,auto_fix,6900,'6900.0'
+4900002351,gl_format_variant,auto_fix,6200,'6200.0'
+4900002404,gl_format_variant,auto_fix,6100,' 6100'
+4900002541,gl_format_variant,auto_fix,6100,' 6100'
+4900002569,gl_format_variant,auto_fix,6900,'6900.0'
+4900002697,gl_format_variant,auto_fix,6300,'6300.0'
+4900002862,gl_format_variant,auto_fix,6150,' 6150'
+4900003044,gl_format_variant,auto_fix,6250,' 6250'
+4900003233,gl_format_variant,auto_fix,6150,' 6150'
+4900003260,gl_format_variant,auto_fix,6300,'6300.0'
+4900003321,gl_format_variant,auto_fix,6050,' 6050'
+4900003323,gl_format_variant,auto_fix,6000,'6000.0'
+4900003525,gl_format_variant,auto_fix,6250,'6250.0'
+4900003680,gl_format_variant,auto_fix,6200,' 6200'
+4900004332,gl_format_variant,auto_fix,6250,'6250.0'
+4900004639,gl_format_variant,auto_fix,6250,'6250.0'
+4900000185,invalid_cost_center,raise_to_data_owner,CC1007,CC1010
+4900000379,invalid_cost_center,raise_to_data_owner,CC1005,CC4001
+4900000936,invalid_cost_center,raise_to_data_owner,CC1004,CC4001
+4900000938,invalid_cost_center,raise_to_data_owner,CC1005,CC1010
+4900001071,invalid_cost_center,raise_to_data_owner,CC1007,CC4001
+4900001223,invalid_cost_center,raise_to_data_owner,CC1004,CC1010
+4900001249,invalid_cost_center,raise_to_data_owner,CC1003,CC9999
+4900001252,invalid_cost_center,raise_to_data_owner,CC1005,CC4001
+4900001272,invalid_cost_center,raise_to_data_owner,CC1007,CC4001
+4900001714,invalid_cost_center,raise_to_data_owner,CC1004,CC1010
+4900002129,invalid_cost_center,raise_to_data_owner,CC1003,CC4001
+4900002544,invalid_cost_center,raise_to_data_owner,CC1004,CC1010
+4900002564,invalid_cost_center,raise_to_data_owner,CC3001,CC4001
+4900002675,invalid_cost_center,raise_to_data_owner,CC3001,CC1010
+4900002780,invalid_cost_center,raise_to_data_owner,CC3003,CC1010
+4900003165,invalid_cost_center,raise_to_data_owner,CC3004,CC9999
+4900003168,invalid_cost_center,raise_to_data_owner,CC1002,CC1010
+4900003173,invalid_cost_center,raise_to_data_owner,CC1005,CC4001
+4900003303,invalid_cost_center,raise_to_data_owner,CC1003,CC4001
+4900003394,invalid_cost_center,raise_to_data_owner,CC1005,CC1010
+4900003545,invalid_cost_center,raise_to_data_owner,CC3003,CC9999
+4900003583,invalid_cost_center,raise_to_data_owner,CC1004,CC9999
+4900003994,invalid_cost_center,raise_to_data_owner,CC1002,CC1010
+4900004042,invalid_cost_center,raise_to_data_owner,CC1001,CC1010
+4900004125,invalid_cost_center,raise_to_data_owner,CC3003,CC1010
+4900004185,invalid_cost_center,raise_to_data_owner,CC3003,CC1010
+4900004218,invalid_cost_center,raise_to_data_owner,CC1005,CC9999
+4900004305,invalid_cost_center,raise_to_data_owner,CC1003,CC4001
+4900004458,invalid_cost_center,raise_to_data_owner,CC1005,CC1010
+4900004590,invalid_cost_center,raise_to_data_owner,CC3001,CC9999
+4900000530,invalid_posting_date,auto_fix_from_fiscal_period,02/02/2026,30/02/2026
+4900001493,invalid_posting_date,auto_fix_from_fiscal_period,01/04/2026,31/02/2026
+4900001676,invalid_posting_date,auto_fix_from_fiscal_period,14/04/2026,00/04/2026
+4900002130,invalid_posting_date,auto_fix_from_fiscal_period,2026-05-12,00/04/2026
+4900002496,invalid_posting_date,auto_fix_from_fiscal_period,2026-06-04,31/02/2026
+4900003056,invalid_posting_date,auto_fix_from_fiscal_period,2026-07-09,31/02/2026
+4900003366,invalid_posting_date,auto_fix_from_fiscal_period,27-Jul-2026,30/02/2026
+4900003684,invalid_posting_date,auto_fix_from_fiscal_period,2026-08-19,2026-13-05
+4900000024,late_posting,flag_for_review,,2026-02-17
+4900000054,late_posting,flag_for_review,,2026-02-15
+4900000113,late_posting,flag_for_review,,2026-02-18
+4900000122,late_posting,flag_for_review,,2026-02-22
+4900000127,late_posting,flag_for_review,,2026-02-20
+4900000144,late_posting,flag_for_review,,2026-02-09
+4900000152,late_posting,flag_for_review,,2026-02-21
+4900000195,late_posting,flag_for_review,,2026-02-15
+4900000221,late_posting,flag_for_review,,2026-02-15
+4900000262,late_posting,flag_for_review,,2026-02-09
+4900000293,late_posting,flag_for_review,,2026-02-17
+4900000297,late_posting,flag_for_review,,2026-02-22
+4900000315,late_posting,flag_for_review,,2026-02-21
+4900000316,late_posting,flag_for_review,,2026-02-13
+4900000427,late_posting,flag_for_review,,2026-02-12
+4900000461,late_posting,flag_for_review,,2026-02-18
+4900000467,late_posting,flag_for_review,,2026-02-15
+4900000509,late_posting,flag_for_review,,2026-02-10
+4900000525,late_posting,flag_for_review,,2026-03-16
+4900000535,late_posting,flag_for_review,,2026-03-14
+4900000562,late_posting,flag_for_review,,2026-03-13
+4900000582,late_posting,flag_for_review,,2026-03-12
+4900000630,late_posting,flag_for_review,,2026-03-10
+4900000709,late_posting,flag_for_review,,2026-03-15
+4900000721,late_posting,flag_for_review,,2026-03-16
+4900000741,late_posting,flag_for_review,,2026-03-13
+4900000759,late_posting,flag_for_review,,2026-03-16
+4900000795,late_posting,flag_for_review,,2026-03-19
+4900000842,late_posting,flag_for_review,,2026-03-11
+4900000885,late_posting,flag_for_review,,2026-03-22
+4900001065,late_posting,flag_for_review,,2026-04-21
+4900001175,late_posting,flag_for_review,,2026-04-11
+4900001202,late_posting,flag_for_review,,2026-04-14
+4900001288,late_posting,flag_for_review,,2026-04-13
+4900001306,late_posting,flag_for_review,,2026-04-11
+4900001311,late_posting,flag_for_review,,2026-04-22
+4900001514,late_posting,flag_for_review,,2026-05-17
+4900001516,late_posting,flag_for_review,,2026-05-09
+4900001540,late_posting,flag_for_review,,2026-05-12
+4900001560,late_posting,flag_for_review,,2026-05-22
+4900001624,late_posting,flag_for_review,,2026-05-13
+4900001626,late_posting,flag_for_review,,2026-05-22
+4900001632,late_posting,flag_for_review,,2026-05-15
+4900001748,late_posting,flag_for_review,,2026-05-10
+4900001787,late_posting,flag_for_review,,2026-05-13
+4900001794,late_posting,flag_for_review,,2026-05-18
+4900001881,late_posting,flag_for_review,,2026-05-12
+4900001924,late_posting,flag_for_review,,2026-05-14
+4900001930,late_posting,flag_for_review,,2026-05-12
+4900001937,late_posting,flag_for_review,,2026-05-22
+4900001998,late_posting,flag_for_review,,2026-06-14
+4900002014,late_posting,flag_for_review,,2026-06-15
+4900002018,late_posting,flag_for_review,,2026-06-13
+4900002047,late_posting,flag_for_review,,2026-06-09
+4900002061,late_posting,flag_for_review,,2026-06-12
+4900002071,late_posting,flag_for_review,,2026-06-13
+4900002116,late_posting,flag_for_review,,2026-06-18
+4900002140,late_posting,flag_for_review,,2026-06-21
+4900002232,late_posting,flag_for_review,,2026-06-16
+4900002249,late_posting,flag_for_review,,2026-06-22
+4900002266,late_posting,flag_for_review,,2026-06-10
+4900002302,late_posting,flag_for_review,,2026-06-19
+4900002349,late_posting,flag_for_review,,2026-06-10
+4900002367,late_posting,flag_for_review,,2026-06-12
+4900002388,late_posting,flag_for_review,,2026-06-11
+4900002447,late_posting,flag_for_review,,2026-06-10
+4900002502,late_posting,flag_for_review,,2026-07-09
+4900002529,late_posting,flag_for_review,,2026-07-13
+4900002531,late_posting,flag_for_review,,2026-07-12
+4900002566,late_posting,flag_for_review,,2026-07-12
+4900002663,late_posting,flag_for_review,,2026-07-14
+4900002671,late_posting,flag_for_review,,2026-07-14
+4900002728,late_posting,flag_for_review,,2026-07-16
+4900002733,late_posting,flag_for_review,,2026-07-09
+4900002804,late_posting,flag_for_review,,2026-07-20
+4900002810,late_posting,flag_for_review,,2026-07-10
+4900002839,late_posting,flag_for_review,,2026-07-11
+4900002864,late_posting,flag_for_review,,2026-07-12
+4900002887,late_posting,flag_for_review,,2026-07-14
+4900002910,late_posting,flag_for_review,,2026-08-12
+4900002967,late_posting,flag_for_review,,2026-08-21
+4900002982,late_posting,flag_for_review,,2026-08-15
+4900002998,late_posting,flag_for_review,,2026-08-20
+4900003163,late_posting,flag_for_review,,2026-08-16
+4900003189,late_posting,flag_for_review,,2026-08-17
+4900003279,late_posting,flag_for_review,,2026-08-13
+4900003289,late_posting,flag_for_review,,2026-08-19
+4900003291,late_posting,flag_for_review,,2026-08-09
+4900003336,late_posting,flag_for_review,,2026-08-22
+4900003425,late_posting,flag_for_review,,2026-09-22
+4900003451,late_posting,flag_for_review,,2026-09-10
+4900003499,late_posting,flag_for_review,,2026-09-13
+4900003540,late_posting,flag_for_review,,2026-09-17
+4900003664,late_posting,flag_for_review,,2026-09-17
+4900003693,late_posting,flag_for_review,,2026-09-19
+4900003760,late_posting,flag_for_review,,2026-09-22
+4900003871,late_posting,flag_for_review,,2026-10-21
+4900003877,late_posting,flag_for_review,,2026-10-09
+4900003948,late_posting,flag_for_review,,2026-10-12
+4900003958,late_posting,flag_for_review,,2026-10-20
+4900003971,late_posting,flag_for_review,,2026-10-15
+4900003974,late_posting,flag_for_review,,2026-10-19
+4900003976,late_posting,flag_for_review,,2026-10-11
+4900004008,late_posting,flag_for_review,,2026-10-17
+4900004014,late_posting,flag_for_review,,2026-10-13
+4900004024,late_posting,flag_for_review,,2026-10-15
+4900004067,late_posting,flag_for_review,,2026-10-20
+4900004074,late_posting,flag_for_review,,2026-10-09
+4900004109,late_posting,flag_for_review,,2026-10-10
+4900004133,late_posting,flag_for_review,,2026-10-13
+4900004175,late_posting,flag_for_review,,2026-10-11
+4900004306,late_posting,flag_for_review,,2026-10-17
+4900004308,late_posting,flag_for_review,,2026-10-11
+4900004367,late_posting,flag_for_review,,2026-11-15
+4900004424,late_posting,flag_for_review,,2026-11-17
+4900004432,late_posting,flag_for_review,,2026-11-22
+4900004486,late_posting,flag_for_review,,2026-11-21
+4900004557,late_posting,flag_for_review,,2026-11-22
+4900004641,late_posting,flag_for_review,,2026-11-18
+4900004663,late_posting,flag_for_review,,2026-11-16
+4900004684,late_posting,flag_for_review,,2026-11-19
+4900004690,late_posting,flag_for_review,,2026-11-16
+4900004736,late_posting,flag_for_review,,2026-11-20
+4900000039,missing_cost_center,raise_to_data_owner,CC1002,
+4900000043,missing_cost_center,raise_to_data_owner,CC1003,
+4900000073,missing_cost_center,raise_to_data_owner,CC3001,
+4900000082,missing_cost_center,raise_to_data_owner,CC3003,
+4900000164,missing_cost_center,raise_to_data_owner,CC1003,
+4900000219,missing_cost_center,raise_to_data_owner,CC1002,
+4900000334,missing_cost_center,raise_to_data_owner,CC3002,
+4900000356,missing_cost_center,raise_to_data_owner,CC1001,
+4900000464,missing_cost_center,raise_to_data_owner,CC3002,
+4900000492,missing_cost_center,raise_to_data_owner,CC3001,
+4900000560,missing_cost_center,raise_to_data_owner,CC1001,
+4900000591,missing_cost_center,raise_to_data_owner,CC1003,
+4900000612,missing_cost_center,raise_to_data_owner,CC1003,
+4900000650,missing_cost_center,raise_to_data_owner,CC1007,
+4900000671,missing_cost_center,raise_to_data_owner,CC1007,
+4900000767,missing_cost_center,raise_to_data_owner,CC2001,
+4900000794,missing_cost_center,raise_to_data_owner,CC1005,
+4900000810,missing_cost_center,raise_to_data_owner,CC1007,
+4900000812,missing_cost_center,raise_to_data_owner,CC3003,
+4900000855,missing_cost_center,raise_to_data_owner,CC3002,
+4900000979,missing_cost_center,raise_to_data_owner,CC1002,
+4900001029,missing_cost_center,raise_to_data_owner,CC3003,
+4900001046,missing_cost_center,raise_to_data_owner,CC2001,
+4900001049,missing_cost_center,raise_to_data_owner,CC1002,
+4900001092,missing_cost_center,raise_to_data_owner,CC1003,
+4900001120,missing_cost_center,raise_to_data_owner,CC3002,
+4900001130,missing_cost_center,raise_to_data_owner,CC1002,
+4900001148,missing_cost_center,raise_to_data_owner,CC1004,
+4900001233,missing_cost_center,raise_to_data_owner,CC2001,
+4900001236,missing_cost_center,raise_to_data_owner,CC3001,
+4900001274,missing_cost_center,raise_to_data_owner,CC2001,
+4900001298,missing_cost_center,raise_to_data_owner,CC3001,
+4900001359,missing_cost_center,raise_to_data_owner,CC1004,
+4900001422,missing_cost_center,raise_to_data_owner,CC3003,
+4900001426,missing_cost_center,raise_to_data_owner,CC1001,
+4900001513,missing_cost_center,raise_to_data_owner,CC1001,
+4900001533,missing_cost_center,raise_to_data_owner,CC1001,
+4900001600,missing_cost_center,raise_to_data_owner,CC1006,
+4900001718,missing_cost_center,raise_to_data_owner,CC1006,
+4900001737,missing_cost_center,raise_to_data_owner,CC1004,
+4900001791,missing_cost_center,raise_to_data_owner,CC1001,
+4900001843,missing_cost_center,raise_to_data_owner,CC1001,
+4900001953,missing_cost_center,raise_to_data_owner,CC3004,
+4900002024,missing_cost_center,raise_to_data_owner,CC1004,
+4900002049,missing_cost_center,raise_to_data_owner,CC3002,
+4900002081,missing_cost_center,raise_to_data_owner,CC1005,
+4900002159,missing_cost_center,raise_to_data_owner,CC2001,
+4900002187,missing_cost_center,raise_to_data_owner,CC1003,
+4900002215,missing_cost_center,raise_to_data_owner,CC1003,
+4900002290,missing_cost_center,raise_to_data_owner,CC1002,
+4900002343,missing_cost_center,raise_to_data_owner,CC1004,
+4900002365,missing_cost_center,raise_to_data_owner,CC1006,
+4900002401,missing_cost_center,raise_to_data_owner,CC3004,
+4900002409,missing_cost_center,raise_to_data_owner,CC1004,
+4900002482,missing_cost_center,raise_to_data_owner,CC1004,
+4900002613,missing_cost_center,raise_to_data_owner,CC3002,
+4900002617,missing_cost_center,raise_to_data_owner,CC3004,
+4900002621,missing_cost_center,raise_to_data_owner,CC1004,
+4900002645,missing_cost_center,raise_to_data_owner,CC3003,
+4900002735,missing_cost_center,raise_to_data_owner,CC1005,
+4900002770,missing_cost_center,raise_to_data_owner,CC1007,
+4900002784,missing_cost_center,raise_to_data_owner,CC1001,
+4900002807,missing_cost_center,raise_to_data_owner,CC1007,
+4900002875,missing_cost_center,raise_to_data_owner,CC1001,
+4900002944,missing_cost_center,raise_to_data_owner,CC1001,
+4900002992,missing_cost_center,raise_to_data_owner,CC3002,
+4900003028,missing_cost_center,raise_to_data_owner,CC1003,
+4900003047,missing_cost_center,raise_to_data_owner,CC1001,
+4900003114,missing_cost_center,raise_to_data_owner,CC3003,
+4900003248,missing_cost_center,raise_to_data_owner,CC1002,
+4900003249,missing_cost_center,raise_to_data_owner,CC1003,
+4900003349,missing_cost_center,raise_to_data_owner,CC1004,
+4900003367,missing_cost_center,raise_to_data_owner,CC1007,
+4900003473,missing_cost_center,raise_to_data_owner,CC1007,
+4900003557,missing_cost_center,raise_to_data_owner,CC1006,
+4900003568,missing_cost_center,raise_to_data_owner,CC1002,
+4900003621,missing_cost_center,raise_to_data_owner,CC1002,
+4900003800,missing_cost_center,raise_to_data_owner,CC1005,
+4900003801,missing_cost_center,raise_to_data_owner,CC1005,
+4900003824,missing_cost_center,raise_to_data_owner,CC3004,
+4900003957,missing_cost_center,raise_to_data_owner,CC1005,
+4900003981,missing_cost_center,raise_to_data_owner,CC3004,
+4900004093,missing_cost_center,raise_to_data_owner,CC3004,
+4900004107,missing_cost_center,raise_to_data_owner,CC1004,
+4900004124,missing_cost_center,raise_to_data_owner,CC3001,
+4900004157,missing_cost_center,raise_to_data_owner,CC1005,
+4900004201,missing_cost_center,raise_to_data_owner,CC1003,
+4900004273,missing_cost_center,raise_to_data_owner,CC3001,
+4900004368,missing_cost_center,raise_to_data_owner,CC1005,
+4900004520,missing_cost_center,raise_to_data_owner,CC1005,
+4900000157,missing_vendor,flag_for_review,PT Garuda Travel Corporate,
+4900000306,missing_vendor,flag_for_review,Legal Partners Adiwangsa,
+4900000324,missing_vendor,flag_for_review,Pacific Trials Pte Ltd,
+4900000377,missing_vendor,flag_for_review,Hotel Kemuning Jakarta,
+4900000426,missing_vendor,flag_for_review,Asosiasi Dokter Forum,
+4900000544,missing_vendor,flag_for_review,Legal Partners Adiwangsa,
+4900000801,missing_vendor,flag_for_review,Legal Partners Adiwangsa,
+4900001002,missing_vendor,flag_for_review,PT Analitika Strategi,
+4900001144,missing_vendor,flag_for_review,PT Kantor Serba Ada,
+4900001173,missing_vendor,flag_for_review,Northwind Advisory LLC,
+4900001242,missing_vendor,flag_for_review,Cloudstream Software Inc,
+4900001338,missing_vendor,flag_for_review,Nexa Licensing GmbH,
+4900001356,missing_vendor,flag_for_review,PT Layanan Umum Prima,
+4900001458,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900001634,missing_vendor,flag_for_review,Northwind Advisory LLC,
+4900001782,missing_vendor,flag_for_review,Nexa Licensing GmbH,
+4900001884,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900001959,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900002036,missing_vendor,flag_for_review,Lotus Medical Events,
+4900002122,missing_vendor,flag_for_review,PT Teknologi Data Andalan,
+4900002285,missing_vendor,flag_for_review,Legal Partners Adiwangsa,
+4900002387,missing_vendor,flag_for_review,PT Analitika Strategi,
+4900002400,missing_vendor,flag_for_review,PT Teknologi Data Andalan,
+4900002450,missing_vendor,flag_for_review,PT Teknologi Data Andalan,
+4900002618,missing_vendor,flag_for_review,Courier Express ID,
+4900002624,missing_vendor,flag_for_review,Aero Booking Services,
+4900002625,missing_vendor,flag_for_review,Helix CRO Services Inc,
+4900002717,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900002905,missing_vendor,flag_for_review,PT Klinik Riset Indonesia,
+4900003062,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900003099,missing_vendor,flag_for_review,Pacific Trials Pte Ltd,
+4900003283,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900003365,missing_vendor,flag_for_review,Biolab Reference Europe,
+4900003474,missing_vendor,flag_for_review,PT Taksi Biru Corporate,
+4900003487,missing_vendor,flag_for_review,Kantor Konsultan Bima & Rekan,
+4900003661,missing_vendor,flag_for_review,Legal Partners Adiwangsa,
+4900003732,missing_vendor,flag_for_review,PT Congress Prima,
+4900003847,missing_vendor,flag_for_review,Singapore Med Summit Pte,
+4900003901,missing_vendor,flag_for_review,Helix CRO Services Inc,
+4900004083,missing_vendor,flag_for_review,Nexa Licensing GmbH,
+4900004187,missing_vendor,flag_for_review,Kantor Konsultan Bima & Rekan,
+4900004208,missing_vendor,flag_for_review,Orion Event Partners,
+4900004386,missing_vendor,flag_for_review,Lotus Medical Events,
+4900004448,missing_vendor,flag_for_review,Lotus Medical Events,
+4900004521,missing_vendor,flag_for_review,PT Garuda Travel Corporate,
+4900004551,missing_vendor,flag_for_review,Lotus Medical Events,
+4900004554,missing_vendor,flag_for_review,PT Garuda Travel Corporate,
+4900004597,missing_vendor,flag_for_review,PT Kreasi Promosi Medika,
+4900004652,missing_vendor,flag_for_review,Northwind Advisory LLC,
+4900004768,missing_vendor,flag_for_review,PT Teknologi Data Andalan,
+4900000186,unmapped_gl_account,raise_to_data_owner,6300,6999
+4900000209,unmapped_gl_account,raise_to_data_owner,6500,6990
+4900000400,unmapped_gl_account,raise_to_data_owner,6000,6999
+4900000415,unmapped_gl_account,raise_to_data_owner,6050,6999
+4900000527,unmapped_gl_account,raise_to_data_owner,6250,6999
+4900000673,unmapped_gl_account,raise_to_data_owner,6250,6130
+4900000751,unmapped_gl_account,raise_to_data_owner,6300,6990
+4900000802,unmapped_gl_account,raise_to_data_owner,6100,6999
+4900000843,unmapped_gl_account,raise_to_data_owner,6500,6999
+4900001109,unmapped_gl_account,raise_to_data_owner,6200,6999
+4900001391,unmapped_gl_account,raise_to_data_owner,6000,6130
+4900001443,unmapped_gl_account,raise_to_data_owner,6250,6990
+4900001848,unmapped_gl_account,raise_to_data_owner,6000,6990
+4900001971,unmapped_gl_account,raise_to_data_owner,6900,6130
+4900002060,unmapped_gl_account,raise_to_data_owner,6250,6130
+4900002254,unmapped_gl_account,raise_to_data_owner,6100,6999
+4900002539,unmapped_gl_account,raise_to_data_owner,6200,6130
+4900002620,unmapped_gl_account,raise_to_data_owner,6250,6130
+4900002680,unmapped_gl_account,raise_to_data_owner,6250,6990
+4900002846,unmapped_gl_account,raise_to_data_owner,6000,6990
+4900003027,unmapped_gl_account,raise_to_data_owner,6100,6999
+4900003235,unmapped_gl_account,raise_to_data_owner,6250,6130
+4900003280,unmapped_gl_account,raise_to_data_owner,6900,6130
+4900003845,unmapped_gl_account,raise_to_data_owner,6100,6999
+4900004358,unmapped_gl_account,raise_to_data_owner,6350,6130
+4900000031,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900000326,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900000390,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900000615,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900000700,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900001343,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900002503,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900002515,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900002840,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900003450,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900003483,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900003888,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900003943,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900004002,unsupported_currency,raise_to_data_owner,IDR,DKK
+4900004207,unsupported_currency,raise_to_data_owner,IDR,DKK
